@@ -12,6 +12,7 @@ body {
   --surface: #9da89b;
   background: var(--surface);
   color: #56534e;
+  font-family: serif;
 }
 
 main {
