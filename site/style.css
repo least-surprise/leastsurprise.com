@@ -9,7 +9,7 @@ body {
   min-height: 100svh;
   display: grid;
   place-items: center;
-  --surface: #a4b0b3;
+  --surface: #9da89b;
   background: var(--surface);
   color: #24211d;
 }
