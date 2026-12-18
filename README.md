@@ -1,3 +1,8 @@
+<!--
+  SPDX-FileCopyrightText: 2026 Least Surprise Oy
+  SPDX-License-Identifier: MIT
+-->
+
 # leastsurprise.com
 
 Static calling card for Least Surprise. No JavaScript or build step.

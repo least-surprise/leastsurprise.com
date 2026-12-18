@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Least Surprise Oy
+# SPDX-License-Identifier: MIT
+
 name: Deploy to GitHub Pages
 
 on:
