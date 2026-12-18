@@ -11,7 +11,7 @@ body {
   place-items: center;
   --surface: #9da89b;
   background: var(--surface);
-  color: #24211d;
+  color: #56534e;
 }
 
 main {
