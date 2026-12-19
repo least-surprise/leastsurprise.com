@@ -32,6 +32,13 @@ main {
   transform-style: preserve-3d;
 }
 
+/* Animate the cutout and the folded paper together. */
+@property --fold {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 30px;
+}
+
 .front, .back {
   --fold: 30px;
   position: relative;
@@ -107,7 +114,12 @@ a { color: inherit; text-decoration: none; }
   outline-offset: 3px;
 }
 
+@keyframes lift-corner {
+  50% { --fold: 36px; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .front { animation: lift-corner 800ms ease-in-out 2s 2; }
   .card { transition: transform 500ms ease-in-out; }
   .front, .back { transition: visibility 0s 250ms; }
 }
